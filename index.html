@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>《吴泽凯 · 美国人模式 / 日本人模式 多巴胺指数测算器》</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="card hero">
+      <div>
+        <p class="eyebrow">研究对象：吴泽凯</p>
+        <h1>《吴泽凯 · 美国人模式 / 日本人模式 多巴胺指数测算器》</h1>
+        <p class="lede">这是一个非医学、用于娱乐与自我反思的多巴胺指数速测工具，以社会学隐喻解释生活节律与动力状态。所有计算在浏览器本地完成，不收集任何数据。</p>
+      </div>
+      <div class="object-chip">当前评估对象：吴泽凯</div>
+    </header>
+
+    <main class="layout">
+      <section class="card result-card">
+        <div class="result-header">
+          <div>
+            <p class="label" id="scoreLabel">多巴胺指数</p>
+            <div class="score" id="scoreDisplay">50</div>
+          </div>
+          <div class="mode-badge" id="modeBadge">模式待定</div>
+        </div>
+        <p id="explanation" class="explanation"></p>
+        <div class="baseline">基准值基于 BASELINE 设定，变更选项即刻重新计算。</div>
+      </section>
+
+      <section class="card suggestions-card">
+        <div class="section-title">
+          <h2>针对吴泽凯的即时建议</h2>
+          <p class="muted">任一下拉选择都会重新生成建议列表。</p>
+        </div>
+        <ul id="suggestionList" class="suggestion-list"></ul>
+      </section>
+
+      <section class="card form-card">
+        <div class="section-title">
+          <h2>生活方式自评（下拉选择）</h2>
+          <p class="muted">每一项选择都会实时影响多巴胺指数与模式判定。</p>
+        </div>
+        <div id="factorsContainer" class="factors"></div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
