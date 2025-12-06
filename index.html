@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>美国能源消费预测 - Trump 2.0 场景</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>美国能源消费预测</h1>
+      <p class="subtitle">XGBoost 风格逻辑模拟 · Trump 2.0 场景</p>
+    </div>
+    <a class="github-link" href="https://github.com/pengsihan867-lang/trump" target="_blank">查看仓库</a>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>场景参数（2025-2028）</h2>
+      <div class="controls">
+        <label>工业回流增速(年均 %)
+          <input type="number" id="industrialGrowth" value="8" step="0.5" />
+        </label>
+        <label>GDP 增速(年均 %)
+          <input type="number" id="gdpGrowth" value="3" step="0.5" />
+        </label>
+        <label>油价 (美元/桶)
+          <input type="number" id="oilPrice" value="60" step="1" />
+        </label>
+        <label>Green Subsidy Index
+          <input type="number" id="subsidy" value="4" min="0" max="10" step="1" />
+        </label>
+        <label>Permitting Ease
+          <input type="number" id="permit" value="9" min="0" max="10" step="1" />
+        </label>
+        <label>Trade Barrier Solar
+          <input type="number" id="tariff" value="9" min="0" max="10" step="1" />
+        </label>
+        <button id="runBtn">运行预测</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>预测曲线</h2>
+      <div id="chart" class="chart"></div>
+      <p class="note">实线：历史(2000-2024) · 虚线：场景预测(2025-2028)。Paradox：补贴下降但在 LCOE 改善+许可宽松下，可再生仍上行。</p>
+    </section>
+
+    <section class="panel">
+      <h2>2025-2028 预测表</h2>
+      <div id="tableContainer" class="table"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>数据为逻辑模拟；若需真实回测，请改为后端拉取 FRED 与模型推理。</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
